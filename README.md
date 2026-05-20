@@ -4,7 +4,9 @@
 
 ### Futuristic Local AI Assistant powered by Ollama + Llama 3
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=39FF14&center=true&vCenter=true&width=700&lines=Cyberpunk+AI+Assistant;Runs+100%25+Locally;ChatGPT-Like+Experience;Streaming+Responses;Built+with+Flask+%2B+Ollama" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=39FF14&center=true&vCenter=true&width=700&lines=Cyberpunk+AI+Assistant;Runs+100%25+Locally;ChatGPT-Like+Experience;Streaming+Responses;Built+with+Flask+%2B+Ollama" />
+</p>
 
 <br>
 
@@ -22,38 +24,35 @@
 
 **Ai Eleven** is a premium locally-hosted AI assistant designed for a smooth ChatGPT-style experience — powered entirely on your own hardware using **Ollama + Llama 3**.
 
-It features:
-
-- ⚡ Real-time streaming responses
-- 🧠 Conversation memory
-- 💾 Persistent local chat history
-- 🎨 Cyberpunk-inspired UI
-- 📱 Mobile responsive design
-- 📝 Markdown rendering
-- 🔥 Zero API costs
+It delivers fast, intelligent, and fully private AI conversations directly from your machine with a futuristic cyberpunk-inspired interface.
 
 No subscriptions.  
+No API costs.  
 No cloud dependency.  
-Your AI. Your machine.
+
+Your AI. Your machine. ⚡
 
 ---
 
 # 🚀 Features
 
 ## 🧠 Smart Conversation Memory
-Ai Eleven remembers previous messages using Ollama's `/api/chat` endpoint for natural conversations.
+Ai Eleven remembers previous conversations using Ollama's `/api/chat` endpoint for natural and context-aware discussions.
 
 ## ⚡ Real-Time Streaming
 Responses stream live word-by-word just like ChatGPT and Claude.
 
 ## 💾 Persistent Chat Storage
-Chats are automatically saved using browser localStorage.
+Chats are automatically saved using browser `localStorage`.
 
-## 🎨 Cyberpunk UI
-A futuristic neon-green dark interface with animations and smooth interactions.
+## 🎨 Cyberpunk Interface
+A futuristic neon-green dark UI with smooth animations and premium styling.
 
 ## 📱 Fully Responsive
-Optimized for desktop, tablet, and mobile devices.
+Optimized for:
+- Desktop
+- Tablet
+- Mobile devices
 
 ## 📝 Markdown Rendering
 Supports:
@@ -65,7 +64,7 @@ Supports:
 via `marked.js`.
 
 ## 🔄 Multi-Model Support
-Switch models instantly:
+Switch AI models instantly:
 - Llama 3
 - Mistral
 - Gemma
@@ -75,27 +74,26 @@ Switch models instantly:
 
 # 📸 Screenshots
 
-## Desktop UI
+<div align="center">
 
-> Add your screenshots here
+## 🖥 Desktop Interface
 
-```md
-static/screenshots/desktop.png
-```
+<img src="https://i.vgy.me/SSX4QK.png" width="100%" style="border-radius:10px;" alt="Ai Eleven Desktop UI"/>
 
-## Mobile UI
+<br><br>
 
-```md
-static/screenshots/mobile.png
-```
+## 🤖 Ai Models 
+
+<img src="https://i.vgy.me/kCMmWN.png" width="100%" style="border-radius:10px;" alt="Ai Eleven Ai Models"/>
+
+</div>
 
 ---
-
 # 🛠 Tech Stack
 
 | Category | Technology |
 |---|---|
-| Frontend | HTML5, CSS3, JavaScript |
+| Frontend | HTML5, CSS3, Vanilla JavaScript |
 | Backend | Python, Flask |
 | AI Engine | Ollama |
 | Model | Llama 3 |
@@ -112,7 +110,8 @@ ai-eleven-chatbot/
 ├── static/
 │   ├── css/
 │   ├── js/
-│   └── assets/
+│   ├── assets/
+│   └── screenshots/
 │
 ├── templates/
 │   └── index.html
@@ -164,10 +163,11 @@ pip install -r requirements.txt
 
 ## 4️⃣ Install Ollama
 
-Download:
+Download Ollama:
+
 https://ollama.com/
 
-Pull Llama 3:
+Pull the Llama 3 model:
 
 ```bash
 ollama pull llama3
@@ -189,7 +189,7 @@ ollama serve
 python app.py
 ```
 
-Open:
+Open in browser:
 
 ```bash
 http://127.0.0.1:5000
@@ -201,12 +201,41 @@ http://127.0.0.1:5000
 
 - 🔊 Voice assistant support
 - 🎤 Speech-to-text
-- 🌐 Web search integration
-- 📄 File upload analysis
-- 🧠 Long-term memory
-- ☁ Cloud deployment
-- 🔐 User authentication
-- 📡 WebSocket streaming
+- 🌐 Internet search integration
+- 📄 PDF & file upload analysis
+- 🧠 Long-term memory system
+- 🎨 Multiple UI themes
+- 👤 User authentication
+- ⚡ WebSocket streaming
+- 🖼 AI image generation
+- 📱 PWA install support
+
+---
+
+# 🧠 How It Works
+
+Ai Eleven uses:
+
+- **Flask** as the backend server
+- **Ollama** for local AI model execution
+- **Llama 3** as the primary language model
+- **JavaScript Fetch API** for real-time communication
+- **Markdown rendering** using `marked.js`
+
+The frontend sends chat history to Flask, which communicates with Ollama through the `/api/chat` endpoint and streams responses back to the UI.
+
+---
+
+# 🔐 Privacy
+
+Ai Eleven runs completely locally on your machine.
+
+✅ No cloud APIs  
+✅ No data collection  
+✅ No subscriptions  
+✅ No external tracking  
+
+Your conversations stay on your hardware.
 
 ---
 
@@ -214,19 +243,29 @@ http://127.0.0.1:5000
 
 Contributions, ideas, and suggestions are welcome.
 
-Fork the repository and build something awesome 🚀
+1. Fork the repository
+2. Create a new branch
+3. Make changes
+4. Submit a pull request
+
+Let's build something awesome together 🚀
 
 ---
 
-# 👨💻 Developer
+# 👨‍💻 Developer
 
-### Hitesh Chourasia
+## Hitesh Chourasia
 
 Self-taught developer passionate about:
-- AI
+
+- Artificial Intelligence
 - Full-stack development
 - Cyberpunk UI design
 - Future technologies
+- Open-source projects
+
+### 🌐 GitHub
+https://github.com/HiteshArya11
 
 ---
 
@@ -238,7 +277,11 @@ This project is licensed under the MIT License.
 
 <div align="center">
 
-### ⭐ If you like this project, consider starring the repository!
+## ⭐ Support The Project
+
+If you like this project, consider giving it a star on GitHub ⭐
+
+<br>
 
 Built with ❤️ by Hitesh Chourasia
 
