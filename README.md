@@ -1,63 +1,245 @@
-# Ai Eleven Chatbot
+<div align="center">
 
-![Ai Eleven Banner](https://via.placeholder.com/1200x400/070f07/39ff14?text=Ai+Eleven+Chatbot)
+# 🤖 Ai Eleven
 
-Ai Eleven is a premium, locally-hosted AI assistant powered by **Llama 3** (via Ollama). It features a cyberpunk-inspired dark theme, local storage memory, markdown support, and real-time response streaming for a ChatGPT-like experience.
+### Futuristic Local AI Assistant powered by Ollama + Llama 3
 
-## ✨ Features
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=39FF14&center=true&vCenter=true&width=700&lines=Cyberpunk+AI+Assistant;Runs+100%25+Locally;ChatGPT-Like+Experience;Streaming+Responses;Built+with+Flask+%2B+Ollama" />
 
-- **Local AI Execution**: Runs completely on your hardware using Ollama. No APIs, no subscriptions.
-- **Conversation Memory**: Remembers past context natively using the `/api/chat` endpoint.
-- **Persistent History**: Saves all your chats in browser `localStorage`. Refresh all you want; your chats stay safe.
-- **Real-Time Streaming**: AI responses type out progressively just like ChatGPT or Claude.
-- **Cyberpunk UI**: A stunning dark neon-green interface with custom animations.
-- **Markdown Support**: Renders bold text, lists, and code blocks beautifully with `marked.js`.
-- **Mobile Responsive**: Fully usable on mobile devices with a sleek sliding hamburger menu.
-- **Model Selector**: Switch between different models (Llama 3, Mistral, Phi-3, Gemma) on the fly via the settings menu!
+<br>
 
-## 🚀 Setup Guide
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge)
+![Llama3](https://img.shields.io/badge/Llama3-00ff88?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
-### Prerequisites
-1. **Python 3.8+** installed and added to PATH.
-2. **Ollama** installed ([Download here](https://ollama.com/)).
-
-### Installation
-1. Clone this repository or download the folder.
-2. Open your terminal in the project directory.
-3. Create a virtual environment and activate it:
-   ```bash
-   python -m venv venv
-   
-   # Windows
-   venv\Scripts\activate
-   
-   # Mac/Linux
-   source venv/bin/activate
-   ```
-4. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Ensure you have the `llama3` model downloaded in Ollama:
-   ```bash
-   ollama pull llama3
-   ```
-
-### Running the App
-1. Start Ollama in the background (or run `ollama serve`).
-2. Start the Flask application:
-   ```bash
-   python app.py
-   ```
-3. Open your browser and navigate to: [http://127.0.0.1:5000](http://127.0.0.1:5000)
-
-## 🛠 Tech Stack
-- **Frontend**: HTML5, CSS3, Vanilla JavaScript, `marked.js`
-- **Backend**: Python, Flask, Requests
-- **LLM Engine**: Ollama (Llama 3 by default)
-
-## 📸 Screenshots
-*(Add screenshots of your UI here!)*
+</div>
 
 ---
-*Built from the AI Yatra tutorial.*
+
+# ✨ Overview
+
+**Ai Eleven** is a premium locally-hosted AI assistant designed for a smooth ChatGPT-style experience — powered entirely on your own hardware using **Ollama + Llama 3**.
+
+It features:
+
+- ⚡ Real-time streaming responses
+- 🧠 Conversation memory
+- 💾 Persistent local chat history
+- 🎨 Cyberpunk-inspired UI
+- 📱 Mobile responsive design
+- 📝 Markdown rendering
+- 🔥 Zero API costs
+
+No subscriptions.  
+No cloud dependency.  
+Your AI. Your machine.
+
+---
+
+# 🚀 Features
+
+## 🧠 Smart Conversation Memory
+Ai Eleven remembers previous messages using Ollama's `/api/chat` endpoint for natural conversations.
+
+## ⚡ Real-Time Streaming
+Responses stream live word-by-word just like ChatGPT and Claude.
+
+## 💾 Persistent Chat Storage
+Chats are automatically saved using browser localStorage.
+
+## 🎨 Cyberpunk UI
+A futuristic neon-green dark interface with animations and smooth interactions.
+
+## 📱 Fully Responsive
+Optimized for desktop, tablet, and mobile devices.
+
+## 📝 Markdown Rendering
+Supports:
+- Code blocks
+- Bold text
+- Lists
+- Inline formatting
+
+via `marked.js`.
+
+## 🔄 Multi-Model Support
+Switch models instantly:
+- Llama 3
+- Mistral
+- Gemma
+- Phi-3
+
+---
+
+# 📸 Screenshots
+
+## Desktop UI
+
+> Add your screenshots here
+
+```md
+static/screenshots/desktop.png
+```
+
+## Mobile UI
+
+```md
+static/screenshots/mobile.png
+```
+
+---
+
+# 🛠 Tech Stack
+
+| Category | Technology |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Backend | Python, Flask |
+| AI Engine | Ollama |
+| Model | Llama 3 |
+| Markdown | marked.js |
+| Storage | Browser localStorage |
+
+---
+
+# 📂 Project Structure
+
+```bash
+ai-eleven-chatbot/
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── assets/
+│
+├── templates/
+│   └── index.html
+│
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+# ⚙ Installation
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/HiteshArya11/ai-eleven-chatbot.git
+cd ai-eleven-chatbot
+```
+
+---
+
+## 2️⃣ Create Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+### Linux / Mac
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 4️⃣ Install Ollama
+
+Download:
+https://ollama.com/
+
+Pull Llama 3:
+
+```bash
+ollama pull llama3
+```
+
+---
+
+## 5️⃣ Start Ollama
+
+```bash
+ollama serve
+```
+
+---
+
+## 6️⃣ Run Ai Eleven
+
+```bash
+python app.py
+```
+
+Open:
+
+```bash
+http://127.0.0.1:5000
+```
+
+---
+
+# 🌟 Future Plans
+
+- 🔊 Voice assistant support
+- 🎤 Speech-to-text
+- 🌐 Web search integration
+- 📄 File upload analysis
+- 🧠 Long-term memory
+- ☁ Cloud deployment
+- 🔐 User authentication
+- 📡 WebSocket streaming
+
+---
+
+# 🤝 Contributing
+
+Contributions, ideas, and suggestions are welcome.
+
+Fork the repository and build something awesome 🚀
+
+---
+
+# 👨💻 Developer
+
+### Hitesh Chourasia
+
+Self-taught developer passionate about:
+- AI
+- Full-stack development
+- Cyberpunk UI design
+- Future technologies
+
+---
+
+# 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+<div align="center">
+
+### ⭐ If you like this project, consider starring the repository!
+
+Built with ❤️ by Hitesh Chourasia
+
+</div>
