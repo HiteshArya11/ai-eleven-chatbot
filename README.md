@@ -5,7 +5,7 @@
 ### Futuristic Local AI Assistant powered by Ollama + Llama 3
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=39FF14&center=true&vCenter=true&width=700&lines=Cyberpunk+AI+Assistant;Runs+100%25+Locally;ChatGPT-Like+Experience;Streaming+Responses;Built+with+Flask+%2B+Ollama" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=39FF14&center=true&vCenter=true&width=900&lines=Cyberpunk+AI+Assistant;Runs+100%25+Locally;Streaming+AI+Responses;Powered+by+Ollama+%2B+Llama+3;Built+by+Hitesh+Chourasia" />
 </p>
 
 <br>
@@ -20,11 +20,39 @@
 
 ---
 
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HiteshArya11&theme=tokyonight" width="100%"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HiteshArya11&theme=tokyonight" width="32%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HiteshArya11&theme=tokyonight" width="32%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HiteshArya11&theme=tokyonight" width="32%"/>
+
+</div>
+
+---
+
 # ✨ Overview
 
-**Ai Eleven** is a premium locally-hosted AI assistant designed for a smooth ChatGPT-style experience — powered entirely on your own hardware using **Ollama + Llama 3**.
+**Ai Eleven** is a futuristic locally-hosted AI assistant designed to deliver a premium ChatGPT-style experience entirely on your own hardware using **Ollama + Llama 3**.
 
-It delivers fast, intelligent, and fully private AI conversations directly from your machine with a futuristic cyberpunk-inspired interface.
+It combines:
+- ⚡ Real-time AI streaming
+- 🧠 Conversation memory
+- 💾 Persistent chat storage
+- 🎨 Cyberpunk-inspired UI
+- 📱 Responsive design
+- 🔐 Full privacy
 
 No subscriptions.  
 No API costs.  
@@ -37,7 +65,7 @@ Your AI. Your machine. ⚡
 # 🚀 Features
 
 ## 🧠 Smart Conversation Memory
-Ai Eleven remembers previous conversations using Ollama's `/api/chat` endpoint for natural and context-aware discussions.
+Ai Eleven remembers previous conversations using Ollama’s `/api/chat` endpoint for natural and context-aware discussions.
 
 ## ⚡ Real-Time Streaming
 Responses stream live word-by-word just like ChatGPT and Claude.
@@ -72,6 +100,16 @@ Switch AI models instantly:
 
 ---
 
+# ⚡ Performance
+
+- 🚀 Fast local inference using Ollama
+- 🧠 Optimized chat memory handling
+- 📦 Lightweight frontend architecture
+- 🔄 Smooth streaming responses
+- 💻 Runs on low to mid-end systems
+
+---
+
 # 📸 Screenshots
 
 <div align="center">
@@ -82,13 +120,14 @@ Switch AI models instantly:
 
 <br><br>
 
-## 🤖 Ai Models 
+## 🤖 AI Models
 
-<img src="https://i.vgy.me/kCMmWN.png" width="100%" style="border-radius:10px;" alt="Ai Eleven Ai Models"/>
+<img src="https://i.vgy.me/kCMmWN.png" width="100%" style="border-radius:10px;" alt="Ai Eleven AI Models"/>
 
 </div>
 
 ---
+
 # 🛠 Tech Stack
 
 | Category | Technology |
@@ -96,7 +135,7 @@ Switch AI models instantly:
 | Frontend | HTML5, CSS3, Vanilla JavaScript |
 | Backend | Python, Flask |
 | AI Engine | Ollama |
-| Model | Llama 3 |
+| AI Model | Llama 3 |
 | Markdown | marked.js |
 | Storage | Browser localStorage |
 
@@ -107,17 +146,18 @@ Switch AI models instantly:
 ```bash
 ai-eleven-chatbot/
 │
-├── static/
-│   ├── css/
-│   ├── js/
-│   ├── assets/
-│   └── screenshots/
+├── backend/
+│   ├── app.py
+│   ├── memory.py
+│   ├── models.py
+│   ├── ai_engine.py
+│   └── requirements.txt
 │
-├── templates/
-│   └── index.html
+├── frontend/
+│   ├── static/
+│   ├── templates/
+│   └── assets/
 │
-├── app.py
-├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
@@ -130,6 +170,7 @@ ai-eleven-chatbot/
 
 ```bash
 git clone https://github.com/HiteshArya11/ai-eleven-chatbot.git
+
 cd ai-eleven-chatbot
 ```
 
@@ -141,6 +182,7 @@ cd ai-eleven-chatbot
 
 ```bash
 python -m venv venv
+
 venv\Scripts\activate
 ```
 
@@ -148,6 +190,7 @@ venv\Scripts\activate
 
 ```bash
 python3 -m venv venv
+
 source venv/bin/activate
 ```
 
@@ -197,6 +240,20 @@ http://127.0.0.1:5000
 
 ---
 
+# 🎯 Why Ai Eleven?
+
+Unlike cloud-based AI chatbots, Ai Eleven focuses on:
+
+- 🔐 Privacy-first AI
+- ⚡ Fast local performance
+- 🎨 Beautiful futuristic design
+- 🧠 Context-aware conversations
+- 💻 Developer-friendly architecture
+
+Ai Eleven is built for users who want complete control over their AI experience without relying on expensive subscriptions or external APIs.
+
+---
+
 # 🌟 Future Plans
 
 - 🔊 Voice assistant support
@@ -226,6 +283,20 @@ The frontend sends chat history to Flask, which communicates with Ollama through
 
 ---
 
+# 🧩 Architecture
+
+```mermaid
+graph TD
+
+A[Frontend UI] --> B[Flask Backend]
+B --> C[Ollama API]
+C --> D[Llama 3 Model]
+
+A --> E[Local Storage]
+```
+
+---
+
 # 🔐 Privacy
 
 Ai Eleven runs completely locally on your machine.
@@ -252,6 +323,19 @@ Let's build something awesome together 🚀
 
 ---
 
+# 🌍 Open Source Vision
+
+Ai Eleven is part of a bigger vision to create futuristic AI-powered tools that are:
+
+- Accessible
+- Privacy-friendly
+- Developer-focused
+- Fully customizable
+
+The project will continue evolving with more advanced AI capabilities and modern user experiences.
+
+---
+
 # 👨‍💻 Developer
 
 ## Hitesh Chourasia
@@ -265,6 +349,7 @@ Self-taught developer passionate about:
 - Open-source projects
 
 ### 🌐 GitHub
+
 https://github.com/HiteshArya11
 
 ---
@@ -277,7 +362,7 @@ This project is licensed under the MIT License.
 
 <div align="center">
 
-## ⭐ Support The Project
+# ⭐ Support The Project
 
 If you like this project, consider giving it a star on GitHub ⭐
 
